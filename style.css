@@ -1,0 +1,481 @@
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Inter", sans-serif;
+     color: white;
+     background-color: #000;
+    
+     
+}
+.nav{
+    background-color: #000;
+    height: 3.5rem;
+    width: 100%;
+    display: flex;
+    position: sticky;
+    top: 0;
+     align-items: center;
+}
+.nav-left{
+    display: flex;
+    width: 200px;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+    /* margin-top: 10px; */
+}
+.logo i{
+      border: 10px solid #121212;
+      margin-top: 15px;
+    border-radius: 50%;
+    font-size: 2rem;
+    align-items: center;
+}
+.nav-left-icons{
+     margin-top: 10px;
+    font-size: 1.8rem;
+    margin-right: 10px;
+     display: flex;
+      margin-left: 20px;
+      align-items: center;
+}
+.nav-home{
+    margin-top: 2px;
+}
+.nav-search{
+    display: flex;
+    justify-content: space-between;
+   
+    width: 420px;
+    align-items: center;
+    height: 40px;
+    margin-top: 2px;
+    border: 3px solid white;
+    border-radius: 50px;
+    opacity: 0.7;
+    background-color: #232223;
+    /* margin-left: 10px; */
+    margin-left: 20px;
+}
+.search-left{
+     font-size: 15px;
+        margin-left: 10px;
+    /* width: 50%; */
+    display: flex;
+     align-items: center;
+     justify-content: space-between;
+}
+.search-right{
+    font-size: 15px;
+    margin-right: 5px;
+    /* width: 50%; */
+    display: flex;
+        align-items: center;
+        justify-content: space-between;
+}
+.search-right div{
+    
+    margin-right: 10px;
+}
+.search-left div{
+    
+    margin-right: 10px;
+}
+.nav-home{
+     border: 8px solid #121212;
+    border-radius: 50%;
+}
+.nav-search:hover{
+    opacity: 1;
+}
+.nav-home:hover{
+    font-weight: 700;
+    transform: scale(20px);
+}
+.nav-right{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 40rem;
+    margin-top: 15px;
+}
+.nav-options a {
+    text-decoration: none;
+    margin-right: 20px;
+    opacity: 0.7;
+}
+.partision{
+    margin-right: 30px;
+    font-weight: 700;
+}
+.badge{
+    color: #000;
+    background-color: #fff;
+    height: 3rem;
+    width: 100px;
+    border-radius: 50px;
+}
+   a:hover{
+    opacity: 1;
+}
+.library{
+    margin-top: 30px;
+    height: 80vh;
+    width: 400px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+   
+ 
+
+    
+    /* justify-content: flex-start; */
+}
+.your-library{
+     background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+}
+.your-library-left{
+    font-size: 1rem;
+    font-weight: 700;
+    margin-left: 20px;
+   
+}
+.your-library-right{
+    font-size: 1rem;
+    /* font-weight: 700; */
+    margin-right: 20px;
+    opacity: 0.8;
+     text-decoration: none;
+}
+.your-library-right a{
+    text-decoration: none;
+    
+}
+.your-library-right:hover{
+    opacity: 1;
+}
+.playlist{
+    line-height: 20px;
+    height: 150px;
+    background-color: #232223;
+    border: 2px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+   
+}
+.playlist h2{
+    background-color: #232223;
+  margin-left: 20px;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 700;
+}
+.playlist p{
+     margin-left: 20px;
+    background-color: #232223;
+    margin-top: 20px;
+    font-size: 13px;
+     font-weight: 600;
+}
+.playlist button{
+     margin-left: 20px;
+   width: 140px;
+    margin-top: 20px;
+    font-size: 13px;
+     font-weight: 600;
+}
+.playlist button:hover{
+    transform: scale(1.1);
+}
+.playlist-2{
+    margin-top: 50px;
+}
+.cookies{
+    font-size: 12px;
+    margin-top: 50px;
+    height: 150px;
+}
+.one{
+     opacity: 0.7;
+}
+.one:hover{
+    opacity: 1;
+}
+.first{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.second{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.two-two{
+    margin-left: 20px;
+}
+.third{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    opacity: 1;
+    font-weight: 700;
+}
+.language{
+    background-color: #000;
+    height: 30px;
+    width: 120px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 30px;
+    margin-bottom: 30px;
+}
+.musicplayer{
+    height: 25vh;
+    width: 100vw;
+}
+.musicplayer{
+    background-color: #121212;
+    margin-left: 0;
+    
+    width: 100vw;
+    position: fixed;
+    display: flex;
+    bottom: 5px;
+    justify-content: flex-start;
+    align-items: center;
+    height: 60px;
+   margin-top: 10px;
+}
+.songd1 a{
+    text-decoration: none;
+}
+.songd1 a:hover{
+    text-decoration: underline;
+}
+.songd2{
+    margin-left: 30px;
+    margin-top: -25px;
+    opacity: 0.7;
+}
+.songd2:hover{
+    opacity: 1;
+}
+
+.musicplayer-left{
+    width: 25vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.musicplayer-left .image-player img{
+    height: 60px;
+    width: 60px;
+    margin-left: 30px;
+    margin-top: 15px;
+    border: 2px solid black;
+}
+.song-details{
+    margin-left: 15px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.song-details p{
+    font-size: 13px;
+    opacity: 0.8;
+    margin-top: 3px;
+}
+.song-details i{
+    opacity: 0.8;
+}
+.playerscontrol img{
+    height: 20px;
+    margin-left: 20px;
+    opacity: 0.7;
+}
+.playerscontrol img:hover{
+    opacity: 1;
+}
+.musicplayer-center{
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.playbackbar{
+    margin-left: 30px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-right: 20px;
+
+}
+.playerscontrol{
+    margin-top: 20px;
+    margin-right: 20px;
+    opacity: 0.7;
+}
+.playbackbar input{
+    color: white;
+    cursor: pointer;
+    width: 400px;
+   
+    
+}
+.musicplayer-right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+   
+}
+.musicplayer-right i{
+    opacity: 0.7;
+     font-size: 1.2rem;
+    margin-right: 20px;
+
+}
+.musicplayer-right i:hover{
+    opacity: 1;
+}
+.main-content{
+    display: flex;
+    
+}
+.main-body{
+    margin-left: 10px;
+    background-color: black;
+   
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    /* overflow: auto; */
+    /* overflow: scroll; */
+    
+}
+.songs-picker{
+     /* background-color: #232223; */
+   
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    overflow: auto;
+}
+
+.body-options button{
+    margin-top: 20px;
+    height: 32px;
+    width: 70px;
+    color: white;
+    background-color: rgb(62, 57, 57);
+    margin-left: 40px;
+}
+.body-options button:hover{
+    background-color: #fff;
+    color: black;
+}
+.body-title{
+    
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    margin-left: 20px;
+    margin-right: 20px;
+     /* background-color: #232223; */
+}
+
+.heading a{
+    /* background-color: #232223; */
+    font-size: 25px;
+    font-weight: bolder;
+    margin-left: 20px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+.heading a:hover{
+    text-decoration: underline;
+}
+.song1 img:hover{
+    transform: scale(1.1);
+    box-shadow: #232223 5px 5px 5px 5px;
+}
+.show-all{
+    /* background-color: #232223; */
+    font-size: 17px;
+    opacity: 0.9;
+      margin-left: 20px;
+    margin-top: 20px;
+}
+.body-songs{
+    /* margin-top: 20px; */
+    /* background-color: #232223; */
+    display: flex;
+    justify-content: space-around;
+    overflow: auto;
+}
+.song1 img{
+    margin-top: 20px;
+    height: 200px;
+    width: 200px;
+    border: 3px solid black;
+
+}
+.song1 h5{
+    margin-top: 10px;
+    text-align: center;
+     /* background-color: #232223; */
+}
+.progressbar{
+    height: 0.2rem;
+    width: 0.2rem;
+}
+.details{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+   
+}
+.details a{
+    margin-top: 10px;
+    text-decoration: none;
+    opacity: 0.7;
+    font-size: 15px;
+    
+}
+.details a:hover{
+    opacity: 1;
+    text-decoration: underline;
+}
+hr{
+    margin-top: 50px;
+    opacity: 0.2;
+    margin-bottom: 50px;
+}
+.footer{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-one a{
+    text-decoration: none;
+    margin-right: 20px;
+    opacity: 0.7;
+}
+.footer2{
+    margin-right: 40px;
+}
